@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:#f1f5f9;
+            margin: 0; padding: 0;
+        }
+        header {
+            background:#0b1220;
+            color:white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        nav { background:#1e293b;}
+
+        nav ul { list-style: nome; display: flex;
+            justify-content: center; gap: 4px;
+            margin: 0; padding:0}
+
+        nav a {display: block; color: #cbd5e1;
+            padding:12px 22px;
+            text-decoration: nome; font-weight: 500;}
+
+        nav a:hover {background: #334155; color:white;}
+        main {max-width: 1000px; margin: 0 auto; padding:30px 20px;}
+        main h2 { color: #0f172a; margin-bottom: 20px; }
+
+        /*GRID DE PRDOUTOS*/
+        .produtos-grid {
+            display: flex;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        /* Cada CARD*/
+        .card {
+            background: white;
+            border-radius:12px;
+            padding:16px;
+            width:200px;
+            box-shadow:0 2px 8px rgba(0, 0, 0, 0,08);
+        }
+
+        /*Caixa de imagem(placeholder)*/
+        .card-img {
+            background: #e2e8f0;
+            height:130px;
+            border-radius:8px;
+            margin-bottom:12px;
+        }  
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Nossa loja</h1>
+        <p>Desenvolvida por: Rafael</p>
+    </header>
+
+    <nav>
+        <ul>
+            <Li><a href="index.html">Início</a></Li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h2>Nossos produtos</h2>
+
+        <div class="produtos-grid">
+
+            <div class="card">
+                <h3>Carta do Rayquaza</h3>
+                <p>Uma carta pokemon do Rayquaza</p>
+                <span class="preco">R$49,90</span>
+
+            </div>
+
+            <div class="card">
+                <h3>Pokemon Emerald</h3>
+                <p>jogo de pokemon da 3 gen</p>
+                <span class="preco">R$100,00</span>
+
+            </div>
+
+            <div class="card">
+                <h3>Aspirador de pó</h3>
+                <p>Aspira pó</p>
+                <span class="preco">R$130,00</span>
+
+            </div>
+        </div>
+
+
+    </main>
+</body>
+</html>
